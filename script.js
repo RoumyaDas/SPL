@@ -2130,7 +2130,7 @@ document.addEventListener("DOMContentLoaded", () => {
     '020826_m70.txt','020826_m66.txt','020826_m67.txt','020826_m68.txt','020826_m69.txt','020826_injury.txt','050826_E.txt','050826_Q1.txt','080826_Q2.txt','090826_F.txt',
     '190926_s09_md01.txt','200926_s09_md02.txt','200926_injury.txt','260926_s09_md03.txt','270926_s09_md04.txt','031026_s09_md05.txt','041026_s09_md06.txt','101026_s09_md07.txt','111026_s09_md08.txt','171026_injury.txt','171026_s09_md09.txt','181026_s09_md10.txt',
     '211026_s09_md11.txt','241026_s09_md12.txt','241026_injury.txt','251026_s09_md13.txt','311026_s09_md14.txt','031126_s09_md15.txt','041126_s09_md16.txt','051126_s09_md17.txt','081126_s09_md18.txt',
-    '141226_s10_auction_day1.txt'
+    '141226_s10_auction_day1.txt','181226_s10_auction_day2.txt'
 
     ]
     ;
